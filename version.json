@@ -6,10 +6,10 @@
   "date": "2026-12-10",
   "min_version": "0.9.0-beta",
   "notes": [
-    "Fixed: увеличение иконок в доке больше не пропадает после открытия консоли или другого окна.",
-    "Fixed: Dynamic Island не выскакивает сам, когда курсор просто проходит мимо. Чтобы он открылся, задержите на нём курсор на полсекунды.",
-    "Fixed: дождь в режиме «Отрисовка: Видеокарта» больше не превращается в огромные кубы, а при выключении пропадает сразу.",
-    "New: стиль острова: Dynamic, Простой (открывается только по клику) или Облако. Выбирается в Настройках → Оформление → Верхняя панель."
+    "Fixed: Dock icon magnification no longer disappears after opening the console or another window.",
+    "Fixed: The Dynamic Island no longer pops up accidentally when you just move your cursor past it. You now need to hover over it for half a second to open it.",
+    "Fixed: In \"Rendering: GPU\" mode, rain no longer turns into giant cubes and disappears immediately when turned off.",
+    "New: You can now choose the island style in Settings → Appearance → Top Bar. The available options are Dynamic, Simple (opens only when clicked), and Cloud."
   ],
   "asset": {
     "url": "https://github.com/Ma7eyka/OTA/releases/download/v0.9.1-beta/fembos-ota-0.9.1-beta.tar.zst",
