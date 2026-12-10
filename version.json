@@ -1,20 +1,23 @@
 {
   "schema": 1,
-  "channel": "beta",
-  "version": "0.9.1-beta",
-  "name": "0.9.1 Beta",
+  "channel": "stable",
+  "version": "0.9.2-alpha",
+  "name": "0.9.2 Alpha",
   "date": "2026-12-10",
-  "min_version": "0.9.0-beta",
+  "min_version": "0.9.1-beta",
   "notes": [
-    "Fixed: Dock icon magnification no longer disappears after opening the console or another window.",
-    "Fixed: The Dynamic Island no longer pops up accidentally when you just move your cursor past it. You now need to hover over it for half a second to open it.",
-    "Fixed: In \"Rendering: GPU\" mode, rain no longer turns into giant cubes and disappears immediately when turned off.",
-    "New: You can now choose the island style in Settings → Appearance → Top Bar. The available options are Dynamic, Simple (opens only when clicked), and Cloud."
+    "New: the FembOS logo is now the Kitty mascot; switch back to the letter F in Appearance → Mascot → FembOS logo.",
+    "New: Liquid Glass (beta) in Appearance — the dock, Dynamic Island, top bar and widgets become clear glass.",
+    "New: macOS-style accent colors: blue, purple, pink, red, orange, yellow, green and graphite.",
+    "New: Energy saving (System → Performance, on by default): weather at up to 30 fps (24 on battery) and paused while a maximized window covers the desktop or the screen is locked.",
+    "New: interface language setting (System → Language): Auto, Русский, English.",
+    "Fixed: Settings no longer show work folder paths or the update server address.",
+    "Fixed: clearer messages when an update cannot be checked or is damaged."
   ],
   "asset": {
-    "url": "https://github.com/Ma7eyka/OTA/releases/download/v0.9.1-beta/fembos-ota-0.9.1-beta.tar.zst",
-    "sha256": "2bc8cf781b0c5fad5fb0836a9a94e16457643aa36d775d26cfc040459c925cec",
-    "size": 54301
+    "url": "https://github.com/Ma7eyka/OTA/releases/download/v0.9.2-alpha/fembos-ota-0.9.2-alpha.tar.zst",
+    "sha256": "31bbfb1c042c3327e8ef239c4c74ac215829a7c5cb085c64efd6008c98f0fbf9",
+    "size": 331776
   },
   "packages": {
     "install": [],
