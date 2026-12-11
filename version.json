@@ -1,19 +1,21 @@
 {
   "schema": 1,
   "channel": "beta",
-  "version": "0.9.3-beta",
-  "name": "0.9.3 Beta",
-  "date": "2026-12-10",
+  "version": "0.9.4-beta",
+  "name": "0.9.4 Beta",
+  "date": "2026-12-11",
   "min_version": "0.9.1-beta",
   "notes": [
-    "New: the app list (dots button in the dock, or Super) is now a Launchpad-style screen: blurred desktop, small search field, large icons in pages with page dots; turn pages with the wheel, a swipe or the arrow keys.",
-    "Fixed: snow on widgets and windows no longer hangs over the rounded corners as a flat strip — it follows the corners, lies in soft drifts and thins out at the ends.",
-    "New: everything from 0.9.2 Alpha — mascot logo, Liquid Glass (beta), macOS accent colors, energy saving, English interface option."
+    "New: “Next to another OS” in the installer works on a computer where Windows takes the whole disk — the installer checks the Windows partition, lets you drag the border between Windows and FembOS, and shrinks Windows safely (files stay in place).",
+    "New: the installer refuses early, before changing anything, when Windows is hibernated, has Fast Startup on, is encrypted with BitLocker or needs chkdsk — and says what to do.",
+    "New: update the Live session over the air, then install — the installed system gets the updated FembOS, not the older one from the USB stick.",
+    "Fixed: the sign-in screen shows the mascot and speaks the system language; the installer’s “What will happen” list is translated into English and scrolls instead of being cut off on small screens.",
+    "New: everything from 0.9.2 and 0.9.3 — Launchpad-style app list, snow that follows rounded corners, mascot logo, Liquid Glass (beta), macOS accent colors, energy saving, English interface."
   ],
   "asset": {
-    "url": "https://github.com/Ma7eyka/OTA/releases/download/v0.9.3-beta/fembos-ota-0.9.3-beta.tar.zst",
-    "sha256": "9707317f1dc35cb9bac466c07c4033d46e90ea90fad6db0be84cb00683112ec8",
-    "size": 6368847
+    "url": "https://github.com/Ma7eyka/OTA/releases/download/v0.9.4-beta/fembos-ota-0.9.4-beta.tar.zst",
+    "sha256": "ecfe8e552fa6bff0e13266687febf34c40c32d494ac27f39f4d896330c4eadc0",
+    "size": 6373418
   },
   "packages": {
     "install": [],
